@@ -1,0 +1,170 @@
+/* Minimal, clean styles for the Task Manager — themed like the screenshot */
+
+* {
+  box-sizing: border-box;
+}
+
+/* Page background */
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, system-ui, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  background: #eef3f8; /* soft light blue-gray */
+  color: #1f2937;
+}
+
+/* Center white card */
+.App {
+  max-width: 720px;
+  margin: 60px auto;
+  padding: 28px;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+/* Header */
+header {
+  margin-bottom: 18px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0 0 6px 0;
+  font-size: 30px;
+  font-weight: 700;
+  color: #2563eb; /* blue title */
+}
+
+header p {
+  margin: 0;
+  color: #6b7280;
+}
+
+/* Form */
+.task-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 18px 0;
+}
+
+/* Input container */
+#inp {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid #dbe3ef;
+  border-radius: 10px;
+  background: #f9fbff;
+}
+
+#inp input {
+  flex: 1;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  font-size: 14px;
+}
+
+/* Add button — blue like screenshot */
+#inp button {
+  border: 0;
+  background: #3b82f6;
+  color: #ffffff;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+#inp button:hover {
+  background: #2563eb;
+}
+
+/* Select buttons */
+#btns {
+  display: flex;
+  gap: 10px;
+}
+
+#btns select {
+  padding: 8px 12px;
+  border: 1px solid #dbe3ef;
+  border-radius: 8px;
+  background: #f9fbff;
+  color: #374151;
+}
+
+/* Task list */
+.task-list {
+  list-style: none;
+  padding: 0;
+  margin: 18px 0;
+}
+
+.task-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding: 12px;
+  border: 1px solid #e5eaf3;
+  border-radius: 10px;
+  background: #ffffff;
+}
+
+/* .task-list li.completed {
+  text-decoration: line-through;
+  opacity: 0.6;
+} */
+
+.task-list li.completed .task-name span {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.task-list button {
+  background: none;
+  border: 0;
+  color: #2563eb;
+  cursor: pointer;
+  padding: 6px 8px;
+  border-radius: 6px;
+}
+
+/* Progress section */
+.progress-tracker {
+  margin-top: 18px;
+  color: #374151;
+}
+
+.progress-bar {
+  height: 8px;
+  background: #e5eaf3;
+  border-radius: 999px;
+  overflow: hidden;
+  margin-top: 8px;
+}
+
+.progress {
+  height: 100%;
+  background: #3b82f6; /* blue progress */
+}
+
+/* Clear button */
+.clear-btn {
+  margin-top: 18px;
+  background: #ef4444;
+  color: #ffffff;
+  border: 0;
+  padding: 10px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.clear-btn:hover {
+  background: #dc2626;
+}
